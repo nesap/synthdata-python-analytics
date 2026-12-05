@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/*
+!data/README.md
+ventas.csv
+clientes.csv
+marketing.csv

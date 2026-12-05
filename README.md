@@ -3,6 +3,8 @@
 **End-to-end Python analytics portfolio project**  
 Vanesa Piccirillo · December 2026
 
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Explore_Now-26A69A?style=for-the-badge&logo=plotly&logoColor=white)](https://nesap.github.io/synthdata-python-analytics/dashboard.html)
+
 ![Python](https://img.shields.io/badge/Python-3.13-285A72) ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-26A69A) ![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Dashboard-285A72)
 
 ## Overview
